@@ -7,8 +7,8 @@ import time
 #player_status
 py_HP=100
 py_att=15
-bag=['철 검', '곡괭이', f'포션 x {ps}']
 ps=3
+bag=['철 검', '곡괭이', f'포션 x {ps}']
 py_weapon='돌 검'
 
 #map
